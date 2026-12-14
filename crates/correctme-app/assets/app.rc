@@ -1,0 +1,3 @@
+// Icons: 1 = normal (exe, tray), 2 = paused (tray).
+1 ICON "correctme.ico"
+2 ICON "paused.ico"

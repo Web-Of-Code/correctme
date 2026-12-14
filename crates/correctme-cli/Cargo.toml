@@ -1,0 +1,13 @@
+[package]
+name = "correctme-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+correctme-core = { version = "0.1.0", path = "../correctme-core" }
+serde_json = "1.0.154"
+
+[[bin]]
+name = "correctme"
+path = "src/main.rs"

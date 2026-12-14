@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><title>CorrectME testbed</title>
+<style>body{font:16px Segoe UI;margin:20px;background:#fff}textarea,div[contenteditable],input{display:block;width:90%;margin:10px 0;padding:8px;border:1px solid #888;font:16px Segoe UI}textarea{height:90px}div[contenteditable]{min-height:60px}</style></head>
+<body>
+<textarea id="a">i went to the  store yesterday , and i buyed some apples .It was realy fun.</textarea>
+<div id="b" contenteditable="true" role="textbox" aria-multiline="true"><p>Their going too the park tomorow, i think its gonna rain.</p><p>I finished the report yesterday, I sent it to Sam.</p></div>
+<input id="c" value="Your welcome to join us, you could of come earlier.">
+<script>
+const ids=['a','b','c'];let k=0;
+function caretEnd(el){el.focus();if(el.setSelectionRange){const n=el.value.length;el.setSelectionRange(n,n);}else{const r=document.createRange();r.selectNodeContents(el.querySelector('p')||el);r.collapse(false);const s=getSelection();s.removeAllRanges();s.addRange(r);}}
+caretEnd(document.getElementById('a'));
+if(!location.search.includes("static"))setInterval(()=>{k=(k+1)%ids.length;caretEnd(document.getElementById(ids[k]));},4000);
+
+if(location.search.includes("demo")){const a=document.getElementById('a');document.body.style.height='3000px';
+setTimeout(()=>{a.value="Hello there. "+a.value;},3000);
+setTimeout(()=>{window.scrollBy(0,25);},6000);
+setTimeout(()=>{a.value=a.value.replace("realy","really");},9000);
+setTimeout(()=>{a.value="I went to the store and I bought milk then I came home and I made dinner and then I watched a movie and it was late so I went to bed and I slept well, it was a good day.";},12000);}
+</script></body></html>

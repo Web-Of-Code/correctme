@@ -1,0 +1,10 @@
+{
+  "name": "CorrectME",
+  "tagline": "An offline writing checker with live underlines in any text field.",
+  "platform": "Windows",
+  "stack": "Rust",
+  "licence": "MIT",
+  "beta": true,
+  "group": null,
+  "site": "https://github.com/Web-Of-Code"
+}

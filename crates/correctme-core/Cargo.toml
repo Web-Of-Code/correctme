@@ -1,0 +1,8 @@
+[package]
+name = "correctme-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+harper-core = { version = "3.2.0", default-features = false }
